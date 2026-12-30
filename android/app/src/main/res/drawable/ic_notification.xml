@@ -1,0 +1,39 @@
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Habit progress ring -->
+    <path
+        android:pathData="M31.5,5.5 C27.5,3.5 22.8,3 18.5,4.5 C10.4,7.3 5,15 5,23.8 C5,34.3 13.4,42.8 23.9,42.8 C27.3,42.8 30.4,41.9 33.1,40.3"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Completion check -->
+    <path
+        android:pathData="M13,23 L20,30 L34,16"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Reminder clock -->
+    <path
+        android:pathData="M34,23 C28.5,23 24,27.5 24,33 C24,38.5 28.5,43 34,43 C39.5,43 44,38.5 44,33 C44,27.5 39.5,23 34,23 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:fillColor="@android:color/transparent"/>
+
+    <path
+        android:pathData="M34,27 L34,33 L39,35"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"/>
+</vector>
