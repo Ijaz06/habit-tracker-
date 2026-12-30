@@ -1,29 +1,49 @@
 # Habit Tracker
 
-A modern Flutter habit-tracking application designed to help users build consistency, maintain daily routines, and monitor their personal progress.
+A modern habit-tracking application built with Flutter, designed to help users develop consistent routines, stay motivated, and track their daily progress.
 
-Built with Flutter and Dart, featuring persistent local storage, customizable reminders, streak tracking, and a modern Liquid Glass-inspired interface.
+Featuring a Liquid Glass-inspired interface, smart reminders, streak tracking, and local data storage.
 
 ## Features
 
-- **Habit Management** – Create, organize, and manage daily habits.
-- **Daily Tracking** – Mark habits as completed and monitor daily progress.
-- **Streak Tracking** – Track consecutive days of habit completion.
-- **Smart Reminders** – Schedule notifications for individual habits, including recurring interval-based reminders.
-- **Local Database** – Store habits and completion records using SQLite.
-- **Customization** – Personalize app preferences and appearance.
-- **Liquid Glass UI** – Modern interface with translucent surfaces and smooth visual elements.
+- **Habit Management** – Create, edit, and manage personal habits.
+- **Daily Progress Tracking** – Track completed habits and monitor daily consistency.
+- **Streak Tracking** – Maintain and monitor consecutive completion streaks.
+- **Smart Notifications** – Receive scheduled reminders for individual habits.
+- **Interval-Based Reminders** – Configure recurring reminders for habits that require multiple check-ins throughout the day.
+- **Insights & Statistics** – View habit progress and track consistency.
+- **Local Database** – Persist habit information and completion records using SQLite.
+- **Customizable Settings** – Manage application preferences and appearance.
+- **Liquid Glass UI** – Modern interface featuring translucent surfaces and smooth visual elements.
+
+## Screenshots
+
+### Home Screen
+
+![Home Screen](assets/screenshots/home.png)
+
+### Insights
+
+![Insights](assets/screenshots/insights.png)
+
+### Settings
+
+![Settings](assets/screenshots/settings.png)
+
+### Edit Habit
+
+![Edit Habit](assets/screenshots/edit-habit.png)
 
 ## Tech Stack
 
-| Technology | Purpose |
+| Technology | Usage |
 |---|---|
-| Flutter | Cross-platform UI development |
-| Dart | Application programming language |
+| Flutter | Cross-platform application development |
+| Dart | Programming language |
 | SQLite | Local database |
 | Sqflite | SQLite database integration |
-| Flutter Local Notifications | Habit reminders |
-| Material UI | Interface components |
+| Flutter Local Notifications | Local habit reminders |
+| Material UI | UI components and styling |
 
 ## Project Structure
 
@@ -60,41 +80,37 @@ lib/
 
 ### Installation
 
-1. Clone the repository:
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Ijaz06/habit-tracker-.git
 ```
 
-2. Navigate to the project directory:
+**2. Navigate to the project directory**
 
 ```bash
 cd habit-tracker-
 ```
 
-3. Install dependencies:
+**3. Install dependencies**
 
 ```bash
 flutter pub get
 ```
 
-4. Run the application:
+**4. Run the application**
 
 ```bash
 flutter run
 ```
 
-## Testing
+## Running Tests
 
-Run the automated tests using:
+Execute the automated test suite using:
 
 ```bash
 flutter test
 ```
-
-## Platform Support
-
-The project includes Flutter platform configurations for Android, iOS, Windows, macOS, Linux, and Web.
 
 ## Author
 
@@ -103,5 +119,7 @@ The project includes Flutter platform configurations for Android, iOS, Windows, 
 GitHub: [@Ijaz06](https://github.com/Ijaz06)
 
 ---
+Made with Flutter and Dart.
 
-*Built with Flutter to make building better habits a consistent part of everyday life.*
+Developed by Mohamed Ijaz
+Virtual Works – App Development Internship
